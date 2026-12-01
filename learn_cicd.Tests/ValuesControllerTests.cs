@@ -30,7 +30,7 @@ namespace learn_cicd.Tests
 
             var ok = Assert.IsType<OkObjectResult>(result);
             var items = Assert.IsAssignableFrom<List<string>>(ok.Value);
-            Assert.Equal(new[] { "x", "cd" }, items);
+            Assert.Equal(new[] { "x", "ce" }, items);
         }
     }
 }
