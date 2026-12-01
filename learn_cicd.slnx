@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="learn_cicd.Tests/learn_cicd.Tests.csproj" />
   <Project Path="learn_cicd/learn_cicd.csproj" />
 </Solution>
