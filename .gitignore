@@ -363,3 +363,4 @@ appsettings.Development.json
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+test-results/
