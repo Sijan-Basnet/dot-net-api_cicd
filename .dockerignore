@@ -1,0 +1,5 @@
+**/bin/
+**/obj/
+**/test-results/
+publish/
+.git/
